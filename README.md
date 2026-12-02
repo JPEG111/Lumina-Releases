@@ -2,7 +2,7 @@
 
 [Download the latest Windows x64 installer](https://github.com/JPEG111/Lumina-Releases/releases/latest).
 
-Lumina is a local résumé editor with 15 templates, A4 PDF export, and optional AI processing on your computer. Open or save drafts using the Windows file dialogs. A user account is unnecessary.
+Lumina is a local résumé editor with 16 templates, a two-page preview, and A4 PDF export. Open and save drafts using the Windows file dialogs. A user account is unnecessary.
 
 On first launch, Lumina checks your hardware and looks for a compatible local model. Use **Local AI** if you need to install Ollama or download the recommended model. **Keep text as pasted** works immediately.
 
