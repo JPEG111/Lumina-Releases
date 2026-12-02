@@ -34,6 +34,6 @@ These are planning figures. Actual AI performance depends on your hardware, the 
 
 ## Set up local AI
 
-Open **Local AI** in the sidebar. Lumina checks your PC and recommends a Gemma model. If needed, choose **Get Ollama**, install it, then return to Lumina and select **Run diagnostics**. Select **Set Up Recommended Model** to download the model. Once it’s ready, use **Structure with AI** or **Edit with AI**. Your résumé text is processed on your PC.
+Open **Local AI** in the sidebar. Lumina checks your PC, lists compatible installed models, and recommends a Gemma model. To choose a model you already have, use **Model to use**. If needed, choose **Get Ollama**, install it, then return to Lumina and select **Run diagnostics**. Select **Set Up Recommended Model** to download the model. Once it’s ready, use **Structure with AI** or **Edit with AI**. Your résumé text is processed on your PC.
 
-Lumina checks for app updates on launch. When the download finishes, choose **Restart to update** in the **Local AI** dialog.
+Lumina checks for app updates on launch. Open **Updates** in the sidebar to see the installed version, check manually, or choose **Restart to update** after a download. In version 1.1.0, the update controls are in **Local AI**.
